@@ -6,4 +6,6 @@
 ## 어려웠던 작업
 
 ## 연관 스터디
-> [vanilla-js](http://vanilla-js.com/)
+> [vue](https://vuejs.org/)  
+> [vanilla-js](http://vanilla-js.com/)  
+> [firebase](https://firebase.google.com/docs/?authuser=1)  
