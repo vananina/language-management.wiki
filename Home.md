@@ -6,3 +6,4 @@
 ## 어려웠던 작업
 
 ## 연관 스터디
+> [vanilla-js](http://vanilla-js.com/)
