@@ -1,4 +1,6 @@
 # Vue Study
+## 환경
+* VueJS ^2.5.21, webpack ^4.28.3, firebase ^5.7.2
 
 ## 개발
 * [firebase 프로젝트 생성](https://ghsoftbiz.atlassian.net/wiki/spaces/~honey/pages/291701639/firebase)
