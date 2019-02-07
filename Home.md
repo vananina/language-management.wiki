@@ -11,7 +11,8 @@
 ## 개발
 * [firebase 프로젝트 생성](https://ghsoftbiz.atlassian.net/wiki/spaces/~honey/pages/291701639/firebase)
 * [firebase DB 생성](https://ghsoftbiz.atlassian.net/wiki/spaces/~honey/pages/291603559/firebase)
-
+* [vuefire 사용법](https://zuhern.github.io/work/2019/01/30/vuefire/)
+* [sheet.js 예제](https://zuhern.github.io/work/2019/02/06/excel/)
 ## 어려웠던 작업
 
 ## 연관 스터디
